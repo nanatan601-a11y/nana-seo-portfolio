@@ -250,10 +250,10 @@ h3 {
 }
 
 .about-portrait-frame {
-  width: min(100%, 320px);
-  aspect-ratio: 0.76;
-  justify-self: center;
-  margin: 7% 0;
+  width: min(100%, 280px);
+  aspect-ratio: 0.7;
+  justify-self: end;
+  margin: 44px 0;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 50%;
