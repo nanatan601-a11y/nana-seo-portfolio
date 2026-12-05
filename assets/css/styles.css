@@ -257,6 +257,7 @@ h3 {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 50%;
+  padding: 18px;
   background: var(--paper);
   box-shadow: 0 16px 42px rgba(21, 29, 25, 0.1);
 }
@@ -264,8 +265,9 @@ h3 {
 .about-portrait-frame img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center 42%;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .about-copy p {
