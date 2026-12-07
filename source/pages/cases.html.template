@@ -41,8 +41,8 @@
           <article class="case-card">
             <span class="tag">E-commerce SEO</span>
             <h3>WJS Home</h3>
-            <p class="en">Dedicated hands-on SEO execution for organic revenue, product discovery, and traffic recovery.</p>
-            <p class="zh">专门负责网站 SEO 落地执行，覆盖自然搜索收入、产品发现和流量恢复。</p>
+            <p class="en">Shopify SEO for a furniture brand. <strong>$265K+</strong> in cumulative organic search revenue.</p>
+            <p class="zh">Shopify 家具电商 SEO，累计自然搜索收入 <strong>$265K+</strong>。</p>
             <div class="button-row compact">
               <a class="btn primary" href="case-wjs.html">View case</a>
               <a class="btn" href="https://wjshomestore.com" target="_blank" rel="noreferrer">Website</a>
@@ -52,8 +52,8 @@
             <span class="tag en">Local SEO + SEM · Remote Project-based</span>
             <span class="tag zh">本地 SEO + SEM · 海外远程项目制</span>
             <h3>Maggie Sun Real Estate</h3>
-            <p class="en">Sole SEO ownership for a remote, project-based local SEO and bilingual SEM engagement.</p>
-            <p class="zh">海外远程项目制，本地 SEO 与双语 SEM 均由我独立负责。</p>
+            <p class="en">Seattle local SEO and Google Ads. Qualified leads grew from <strong>7 to 41</strong>, with <strong>6 closed transactions</strong>.</p>
+            <p class="zh">西雅图本地 SEO 与 Google Ads，有效询盘从 <strong>7 个增至 41 个</strong>，支持 <strong>6 笔成交</strong>。</p>
             <div class="button-row compact">
               <a class="btn primary" href="case-maggie.html">View case</a>
               <a class="btn" href="https://maggiesunre.com" target="_blank" rel="noreferrer">Website</a>
@@ -62,8 +62,8 @@
           <article class="case-card">
             <span class="tag">B2B SEO + SEM</span>
             <h3>Moka SFX</h3>
-            <p class="en">Sole SEO ownership across B2B SEO, SEM, and inquiry-quality optimization.</p>
-            <p class="zh">独立负责 B2B SEO、SEM 与询盘质量优化。</p>
+            <p class="en">B2B stage equipment. Organic inquiries doubled from <strong>100 to 200</strong>, and monthly ad spend fell <strong>about 33%</strong>.</p>
+            <p class="zh">B2B 舞台设备。自然询盘从 <strong>100 条增至 200 条</strong>，月度广告费下降约 <strong>33%</strong>。</p>
             <div class="button-row compact">
               <a class="btn primary" href="case-mokafx.html">View case</a>
               <a class="btn" href="https://mokasfx.com" target="_blank" rel="noreferrer">Website</a>
@@ -72,8 +72,8 @@
           <article class="case-card">
             <span class="tag">Early B2B SEO</span>
             <h3>Sunsara Beauty</h3>
-            <p class="en">Sole SEO practitioner for the early-stage growth of an overseas hair care website.</p>
-            <p class="zh">作为项目唯一 SEO 执行人员，负责海外洗护 B2B 网站的早期增长。</p>
+            <p class="en">Early-stage SEO for a hair care brand. <strong>50+ organic inquiries per month</strong> and <strong>1 closed sale</strong>.</p>
+            <p class="zh">海外护发品牌 SEO 冷启动。每月获得 <strong>50+ 条自然询盘</strong>，促成 <strong>1 笔成交</strong>。</p>
             <div class="button-row compact">
               <a class="btn primary" href="case-sunsara.html">View case</a>
               <a class="btn" href="https://sunsarabeauty.com" target="_blank" rel="noreferrer">Website</a>
@@ -94,10 +94,10 @@
         <a href="mailto:nanatan601@gmail.com">nanatan601@gmail.com</a>
         <a href="tel:+8618824148436">+86 188 2414 8436</a>
         <div class="footer-resumes">
-          <a class="btn en" href="assets/resume/Nana-Tan-SEO-Resume-EN.pdf" download>Download Resume (EN)</a>
-          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download>Download Resume (Chinese)</a>
-          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download>下载中文简历</a>
-          <a class="btn zh" href="assets/resume/Nana-Tan-SEO-Resume-EN.pdf" download>下载英文简历</a>
+          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download="Nana-Tan-Resume-B2B-ZH.pdf">Download B2B Resume (Chinese)</a>
+          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-B2C-ZH.pdf" download>Download B2C Resume (Chinese)</a>
+          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download="谈丹娜-海外SEO-B2B.pdf">下载 B2B 简历</a>
+          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-B2C-ZH.pdf" download="谈丹娜-海外SEO-B2C.pdf">下载 B2C 简历</a>
         </div>
       </div>
     </footer>

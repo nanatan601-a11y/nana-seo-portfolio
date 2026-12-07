@@ -31,7 +31,7 @@
           <p class="eyebrow en">SEO Strategist Portfolio</p>
           <p class="eyebrow zh">SEO 策略作品集</p>
           <h1 class="en">SEO Strategist focused on organic growth across e-commerce, B2B, and local markets.</h1>
-          <h1 class="zh">专注电商、B2B 与本地市场自然增长的 SEO Strategist。</h1>
+          <h1 class="zh">电商、B2B 与本地市场 SEO 策略师</h1>
           <p class="lead en">
             I help B2B, e-commerce, and local SEO websites turn search visibility into qualified leads and revenue.
           </p>
@@ -52,37 +52,44 @@
       </section>
 
       <section class="section">
-        <div class="section-intro">
-          <p class="eyebrow en">About</p>
-          <p class="eyebrow zh">关于</p>
-          <h2 class="en">About Nana Tan</h2>
-          <h2 class="zh">关于 Nana Tan</h2>
-          <p class="en">
-            A bilingual SEO strategist with hands-on experience in B2B, B2C e-commerce, and local SEO growth.
-          </p>
-          <p class="zh">
-            我是一名双语 SEO 策略型人才，有 B2B、C 端电商和本地 SEO 增长经验。
-          </p>
-        </div>
-        <div class="about-copy">
-          <p class="en">
-            I care about SEO results that matter: traffic, leads, purchases, revenue, and AI search visibility. My work connects keyword research, content, technical SEO, SEM, GEO, and page optimization into one growth system.
-          </p>
-          <p class="en">
-            B2C e-commerce trained me to read data quickly and think about conversion. B2B and local SEO helped me go deeper into one market, understand real customer questions, and build long-term search assets.
-          </p>
-          <p class="en">
-            I work well with content teams, developers, designers, website operators, product teams, sales, and support teams. I like turning messy SEO tasks into clear plans that can actually be done.
-          </p>
-          <p class="zh">
-            我关注真正有价值的 SEO 结果：流量、询盘、购买、收入，以及 AI 搜索曝光。我会把关键词研究、内容、技术 SEO、SEM、GEO 和页面优化连接成一个完整的增长系统。
-          </p>
-          <p class="zh">
-            C 端电商训练了我的数据敏感度和转化意识；B2B 和本地 SEO 让我更擅长深挖用户问题、理解市场需求，并沉淀长期搜索资产。
-          </p>
-          <p class="zh">
-            我能和内容、开发、设计、网站运营、产品、销售和客服团队协作，也擅长把混乱的 SEO 问题整理成清晰、能落地的执行计划。
-          </p>
+        <div class="about-layout">
+          <div class="about-content">
+            <div class="section-intro">
+              <p class="eyebrow en">About</p>
+              <p class="eyebrow zh">关于</p>
+              <h2 class="en">About Nana Tan</h2>
+              <h2 class="zh">关于 Nana Tan</h2>
+              <p class="en">
+                A bilingual SEO strategist with hands-on experience in B2B, B2C e-commerce, and local SEO growth.
+              </p>
+              <p class="zh">
+                我是一名双语 SEO 策略型人才，有 B2B、C 端电商和本地 SEO 增长经验。
+              </p>
+            </div>
+            <div class="about-copy">
+              <p class="en">
+                I care about SEO results that matter: traffic, leads, purchases, revenue, and AI search visibility. My work connects keyword research, content, technical SEO, SEM, GEO, and page optimization into one growth system.
+              </p>
+              <p class="en">
+                B2C e-commerce trained me to read data quickly and think about conversion. B2B and local SEO helped me go deeper into one market, understand real customer questions, and build long-term search assets.
+              </p>
+              <p class="en">
+                I work well with content teams, developers, designers, website operators, product teams, sales, and support teams. I like turning messy SEO tasks into clear plans that can actually be done.
+              </p>
+              <p class="zh">
+                我关注真正有价值的 SEO 结果：流量、询盘、购买、收入，以及 AI 搜索曝光。我会把关键词研究、内容、技术 SEO、SEM、GEO 和页面优化连接成一个完整的增长系统。
+              </p>
+              <p class="zh">
+                C 端电商训练了我的数据敏感度和转化意识；B2B 和本地 SEO 让我更擅长深挖用户问题、理解市场需求，并沉淀长期搜索资产。
+              </p>
+              <p class="zh">
+                我能和内容、开发、设计、网站运营、产品、销售和客服团队协作，也擅长把混乱的 SEO 问题整理成清晰、能落地的执行计划。
+              </p>
+            </div>
+          </div>
+          <figure class="about-portrait-frame">
+            <img src="assets/img/nana-tan.webp" alt="nanatan, seo at b2c, b2b and local seo, nanatan601@gmail.com" width="475" height="757" loading="lazy" decoding="async">
+          </figure>
         </div>
       </section>
 
@@ -97,11 +104,11 @@
           <div class="timeline-item">
             <span class="date">2025.11 - 2026.08</span>
             <div><strong>WJS Home</strong><p>B2C SEO Strategist</p></div>
-            <p class="en">Dedicated hands-on SEO / $260K+ USD Organic Search revenue / full-funnel growth</p>
-            <p class="zh">网站专职 SEO 执行 / 超过 26 万美元自然搜索收入 / 全链路增长</p>
+            <p class="en">$265K+ in cumulative organic search revenue through Shopify SEO</p>
+            <p class="zh">Shopify 电商 SEO，累计自然搜索收入 $265K+</p>
           </div>
           <div class="timeline-item">
-            <span class="date">2026.01 - 2026.07</span>
+            <span class="date">2026.01–2026.08</span>
             <div><strong>Maggie Sun Real Estate Group</strong><p class="en">Local SEO &amp; SEM Strategist · Remote Project-based</p><p class="zh">本地 SEO &amp; SEM 策略师 · 海外远程项目制</p></div>
             <p class="en">Sole SEO owner / 41 qualified leads / 6 closed transactions</p>
             <p class="zh">独立负责 SEO 与 SEM / 41 个有效线索 / 6 个成交</p>
@@ -109,8 +116,8 @@
           <div class="timeline-item">
             <span class="date">2025.05 - 2025.09</span>
             <div><strong>Moka SFX</strong><p>B2B SEO + SEM Specialist</p></div>
-            <p class="en">Sole SEO owner / 400+ inquiries / technical SEO / Google Ads</p>
-            <p class="zh">项目唯一 SEO 负责人 / 400+ 询盘 / 技术 SEO / Google Ads</p>
+            <p class="en">Organic inquiries grew from 100 to 200, and monthly ad spend fell about 33%</p>
+            <p class="zh">自然询盘从 100 条增至 200 条，月度广告费下降约 33%</p>
           </div>
           <div class="timeline-item">
             <span class="date">2022.11 - 2023.08</span>
@@ -126,9 +133,9 @@
           </div>
           <div class="timeline-item">
             <span class="date">2020.07 - 2021.03</span>
-            <div><strong>Sunsara Beauty / Guangzhou Kaihe Technology</strong><p>SEO Intern &amp; Part-time SEO</p></div>
-            <p class="en">Sole SEO practitioner / keyword research / English content</p>
-            <p class="zh">项目唯一 SEO 执行人员 / 关键词研究 / 英文内容</p>
+            <div><strong>Sunsara Beauty</strong><p>SEO Intern &amp; Part-time SEO</p></div>
+            <p class="en">50+ organic inquiries per month and 1 closed sale</p>
+            <p class="zh">每月 50+ 条自然询盘，促成 1 笔成交</p>
           </div>
         </div>
       </section>
@@ -144,32 +151,44 @@
           <article class="case-card">
             <span class="tag">E-commerce SEO</span>
             <h3>WJS Home</h3>
-            <p class="en">E-commerce SEO for organic revenue and product discovery.</p>
-            <p class="zh">面向自然搜索收入和产品发现的电商 SEO 案例。</p>
+            <p class="en">Shopify SEO for a furniture brand. <strong>$265K+</strong> in cumulative organic search revenue.</p>
+            <p class="zh">Shopify 家具电商 SEO，累计自然搜索收入 <strong>$265K+</strong>。</p>
             <a class="btn" href="case-wjs.html">View case</a>
           </article>
           <article class="case-card">
             <span class="tag en">Local SEO + SEM · Remote Project-based</span>
             <span class="tag zh">本地 SEO + SEM · 海外远程项目制</span>
             <h3>Maggie Sun Real Estate</h3>
-            <p class="en">Local SEO and bilingual SEM for a high-value Seattle real estate brand.</p>
-            <p class="zh">西雅图高客单价房地产行业的 Local SEO 与双语 SEM 案例。</p>
+            <p class="en">Seattle local SEO and Google Ads. Qualified leads grew from <strong>7 to 41</strong>, with <strong>6 closed transactions</strong>.</p>
+            <p class="zh">西雅图本地 SEO 与 Google Ads，有效询盘从 <strong>7 个增至 41 个</strong>，支持 <strong>6 笔成交</strong>。</p>
             <a class="btn" href="case-maggie.html">View case</a>
           </article>
           <article class="case-card">
             <span class="tag">B2B SEO + SEM</span>
             <h3>Moka SFX</h3>
-            <p class="en">B2B SEO and SEM for higher-quality leads.</p>
-            <p class="zh">面向高质量询盘的 B2B SEO 与 SEM 案例。</p>
+            <p class="en">B2B stage equipment. Organic inquiries doubled from <strong>100 to 200</strong>, and monthly ad spend fell <strong>about 33%</strong>.</p>
+            <p class="zh">B2B 舞台设备。自然询盘从 <strong>100 条增至 200 条</strong>，月度广告费下降约 <strong>33%</strong>。</p>
             <a class="btn" href="case-mokafx.html">View case</a>
           </article>
           <article class="case-card">
             <span class="tag">Early B2B SEO</span>
             <h3>Sunsara Beauty</h3>
-            <p class="en">Earlier B2B SEO foundation for an overseas hair care website.</p>
-            <p class="zh">海外洗护 B2B 网站的早期 SEO 基础经验。</p>
+            <p class="en">Early-stage SEO for a hair care brand. <strong>50+ organic inquiries per month</strong> and <strong>1 closed sale</strong>.</p>
+            <p class="zh">海外护发品牌 SEO 冷启动。每月获得 <strong>50+ 条自然询盘</strong>，促成 <strong>1 笔成交</strong>。</p>
             <a class="btn" href="case-sunsara.html">View case</a>
           </article>
+        </div>
+      </section>
+      <section class="section intelligence-section">
+        <div class="intelligence-layout">
+          <div class="section-intro">
+            <h2 class="en">SEO goes with better inputs.</h2>
+            <h2 class="zh">SEO 离不开高质量输入。</h2>
+            <p class="en">Strong SEO work depends on what goes in as much as what comes out. I built an intelligence hub to connect first-party updates, industry research and expert perspectives to practical decisions.</p>
+            <p class="zh">SEO 的成效不仅取决于最终产出，也取决于持续获取什么信息。我搭建了一个情报平台，将官方动态、行业研究和专家观点连接到实际判断与行动。</p>
+          </div>
+          <a class="btn primary en" href="https://nanatan601-a11y.github.io/seo-intelligence-hub/" target="_blank" rel="noopener noreferrer">Check the latest SEO updates</a>
+          <a class="btn primary zh" href="https://nanatan601-a11y.github.io/seo-intelligence-hub/" target="_blank" rel="noopener noreferrer">查看最新 SEO 资讯</a>
         </div>
       </section>
     </main>
@@ -185,10 +204,10 @@
         <a href="mailto:nanatan601@gmail.com">nanatan601@gmail.com</a>
         <a href="tel:+8618824148436">+86 188 2414 8436</a>
         <div class="footer-resumes">
-          <a class="btn en" href="assets/resume/Nana-Tan-SEO-Resume-EN.pdf" download>Download Resume (EN)</a>
-          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download>Download Resume (Chinese)</a>
-          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download>下载中文简历</a>
-          <a class="btn zh" href="assets/resume/Nana-Tan-SEO-Resume-EN.pdf" download>下载英文简历</a>
+          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download="Nana-Tan-Resume-B2B-ZH.pdf">Download B2B Resume (Chinese)</a>
+          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-B2C-ZH.pdf" download>Download B2C Resume (Chinese)</a>
+          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download="谈丹娜-海外SEO-B2B.pdf">下载 B2B 简历</a>
+          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-B2C-ZH.pdf" download="谈丹娜-海外SEO-B2C.pdf">下载 B2C 简历</a>
         </div>
       </div>
     </footer>

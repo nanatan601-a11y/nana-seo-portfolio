@@ -61,11 +61,11 @@ PAGE_META = {
     "case-wjs.html": {
         "en": (
             "WJS Home E-commerce SEO Case Study | Nana Tan",
-            "E-commerce SEO case study covering $260K+ USD in GA4 Organic Search revenue, Shopify technical SEO, content growth, and traffic recovery.",
+            "E-commerce SEO case study covering $265K+ in GA4 organic search revenue, Shopify technical SEO, content growth, and traffic recovery.",
         ),
         "zh": (
             "WJS Home 电商 SEO 案例｜谈丹娜",
-            "覆盖超过 26 万美元 GA4 自然搜索收入、Shopify 技术 SEO、内容增长和流量恢复的电商 SEO 案例。",
+            "覆盖 $265K+ GA4 自然搜索收入、Shopify 技术 SEO、内容增长和流量恢复的电商 SEO 案例。",
         ),
         "type": "CreativeWork",
         "image": "assets/img/wjs-ga4.png",
@@ -80,6 +80,7 @@ PAGE_META = {
             "覆盖自然流量增长、询盘质量分析、技术 SEO 和广告降本增效的 B2B SEO 与 SEM 案例。",
         ),
         "type": "CreativeWork",
+        "image": "assets/img/moka-semrush-2025-09-16.png",
     },
     "case-sunsara.html": {
         "en": (
@@ -91,7 +92,7 @@ PAGE_META = {
             "覆盖关键词研究、英文内容、产品页优化、发布流程和自然询盘增长的早期 B2B SEO 案例。",
         ),
         "type": "CreativeWork",
-        "image": "assets/img/sunsara-comments.jpg",
+        "image": "assets/img/sunsara-semrush-2021-02.png",
     },
     "case-maggie-local-growth.html": {
         "en": (
@@ -153,13 +154,12 @@ ZH_TEXT = {
     "Google Ads: keyword campaigns, CTR, cost, and lead forms.": "Google Ads：关键词广告、CTR、费用及线索表单。",
     "GSC: clicks and impressions after tracking setup.": "GSC：追踪搭建后的点击与展示数据。",
     "GSC Generative AI: 44.4K impressions.": "GSC Generative AI：44.4K 次展示。",
-    "GA4: $265,788.78 in Organic Search revenue, Nov 1, 2025-Jul 31, 2026.": "GA4：2025 年 11 月 1 日至 2026 年 7 月 31 日期间，Organic Search 收入为 265,788.78 美元。",
+    "GA4: $265,788.78 in Organic Search revenue, Nov 1, 2025-Jul 31, 2026.": "GA4：2025 年 11 月 1 日至 2026 年 7 月 31 日，自然搜索收入为 $265,788.78。",
     "GA4 pre-engagement baseline: Jul 1-Oct 31, 2025.": "GA4 项目开始前基线：2025 年 7 月 1 日至 10 月 31 日。",
     "GSC: 16.7K clicks and 1.16M impressions.": "GSC：16.7K 次点击和 1.16M 次展示。",
     "GSC Generative AI: 50.7K impressions.": "GSC Generative AI：50.7K 次展示。",
     "GSC indexing: 4.14K indexed pages.": "GSC 收录：4.14K 个已收录页面。",
     "Core Web Vitals: Passed, with LCP 1.7s, INP 121ms, CLS 0.": "Core Web Vitals：通过评估，LCP 1.7 秒、INP 121 毫秒、CLS 0。",
-    "Blog proof: “Curly Hair Struggles” received 433 comments.": "博客证明：《Curly Hair Struggles》获得 433 条评论。",
 }
 
 ARIA_ZH = {

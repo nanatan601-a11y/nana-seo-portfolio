@@ -40,11 +40,11 @@
         <aside class="case-meta">
           <span class="en"><strong>My Role:</strong> Local SEO &amp; SEM Strategist</span>
           <span class="en"><strong>Market:</strong> Seattle Real Estate, US</span>
-          <span class="en"><strong>Period:</strong> January–July 2026</span>
+          <span class="en"><strong>Case study period:</strong> January–August 2026</span>
           <span class="en"><strong>Data Source:</strong> GSC, Google Ads, Brivity CRM &amp; Reddit</span>
           <span class="zh"><strong>我的职责：</strong>Local SEO 与 SEM Strategist</span>
           <span class="zh"><strong>市场：</strong>美国西雅图房地产</span>
-          <span class="zh"><strong>周期：</strong>2026.01–2026.07</span>
+          <span class="zh"><strong>案例周期：</strong>2026.01–2026.08</span>
           <span class="zh"><strong>数据来源：</strong>GSC、Google Ads、Brivity CRM 与 Reddit</span>
         </aside>
       </section>
@@ -159,10 +159,10 @@
         <a href="mailto:nanatan601@gmail.com">nanatan601@gmail.com</a>
         <a href="tel:+8618824148436">+86 188 2414 8436</a>
         <div class="footer-resumes">
-          <a class="btn en" href="assets/resume/Nana-Tan-SEO-Resume-EN.pdf" download>Download Resume (EN)</a>
-          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download>Download Resume (Chinese)</a>
-          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download>下载中文简历</a>
-          <a class="btn zh" href="assets/resume/Nana-Tan-SEO-Resume-EN.pdf" download>下载英文简历</a>
+          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download="Nana-Tan-Resume-B2B-ZH.pdf">Download B2B Resume (Chinese)</a>
+          <a class="btn en" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-B2C-ZH.pdf" download>Download B2C Resume (Chinese)</a>
+          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf" download="谈丹娜-海外SEO-B2B.pdf">下载 B2B 简历</a>
+          <a class="btn zh" href="assets/resume/Tan-Danna-Overseas-SEO-Resume-B2C-ZH.pdf" download="谈丹娜-海外SEO-B2C.pdf">下载 B2C 简历</a>
         </div>
       </div>
     </footer>

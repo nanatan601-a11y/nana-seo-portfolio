@@ -462,6 +462,10 @@ h3 {
   margin: 28px 0;
 }
 
+.metrics-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .compact-section {
   padding-top: 32px;
   padding-bottom: 32px;

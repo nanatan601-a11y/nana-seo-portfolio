@@ -65,10 +65,9 @@ if not (ROOT / "sitemap.xml").exists():
     ERRORS.append("missing sitemap.xml")
 if not (ROOT / "robots.txt").exists():
     ERRORS.append("missing robots.txt")
-if not (ROOT / "assets/resume/Nana-Tan-SEO-Resume-EN.pdf").exists():
-    ERRORS.append("missing English resume PDF")
-if not (ROOT / "assets/resume/Tan-Danna-Overseas-SEO-Resume-ZH.pdf").exists():
-    ERRORS.append("missing Chinese resume PDF")
+for resume in ("Tan-Danna-Overseas-SEO-Resume-ZH.pdf", "Tan-Danna-Overseas-SEO-Resume-B2C-ZH.pdf"):
+    if not (ROOT / "assets" / "resume" / resume).is_file():
+        ERRORS.append(f"missing resume PDF: {resume}")
 
 if ERRORS:
     raise SystemExit("\n".join(ERRORS))
